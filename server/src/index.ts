@@ -13,8 +13,8 @@ const serverConfig = {
 app.use(cors());
 app.use(express.json());
 
-app.get("/test", (req, res) => {
-  res.json({ message: "Test response from English App" });
+app.get("/test", (_req, res) => {
+  res.json({ message: "Test response from English App." });
 });
 
 const startServer = async () => {
